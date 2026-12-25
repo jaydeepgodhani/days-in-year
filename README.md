@@ -63,5 +63,3 @@ Returns the number of days left in the current calendar year.
 ## Notes
 * **Leap years:** Automatically detects leap years (366 days vs. 365 days) when calculating remaining days and percentages.
 * **Invalid parameter types:** If a non-boolean value is passed to `asPercentage`, both functions safely fall back to returning the raw day count.
-
-# test
