@@ -1,0 +1,35 @@
+{
+  "name": "days-in-year",
+  "version": "1.0.0",
+  "description": "Calculate days passed and days remaining in the current year as a count or percentage.",
+  "type": "module",
+  "main": "./year.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./year.js"
+    }
+  },
+  "files": [
+    "year.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "keywords": [
+    "days",
+    "year",
+    "date",
+    "time",
+    "countdown",
+    "percentage",
+    "leap-year"
+  ],
+  "author": "Jaydeep Godhani <jaydeepgodhani16@gmail.com> (https://godhani.in)",
+  "homepage": "https://github.com/jaydeepgodhani/days-in-year#readme",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaydeepgodhani/days-in-year.git"
+  }
+}
